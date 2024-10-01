@@ -1,0 +1,1 @@
+Tu budu ulozene zapisnice zo vsetkych stretnuti
