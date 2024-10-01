@@ -1,0 +1,1 @@
+# Zapisnice z timovych stretnuti
