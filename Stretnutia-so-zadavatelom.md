@@ -34,7 +34,7 @@ Do SQLite dávame primárne:
 
 pri kategóriach je veľmi podstatné aby sme dodržali presný formát stringu
 
-Do exportného súbor ktorý si používateľ generuje:
+Do exportného súbor ktorý si používateľ generuje dávame:
 - registracne cislo bežca
 - kategoria bežca
 - meno bežca
