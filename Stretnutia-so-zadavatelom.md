@@ -3,7 +3,20 @@
 ## Poznamky zo stretnutia so zadavatelom 30.9.2024
 
 is.orienting.sk
+- zoznamy pretekov 
+- prihlasovanie na preteky 
+- vzdy prihlasuje jeden clovek za cely klub
+- kluby maju interne prihlasovacie systemy 
+- vyrabaju subor ktory obsahuje:
+  - registracne cislo
+  - kategoria 
+  - meno
+  - import do celoslovenskeho systemu
+- kazde preteky maju ine kategorie
 - exisutje api 
+- vypisy pretekov 
+-
+
 ---------
 
 
