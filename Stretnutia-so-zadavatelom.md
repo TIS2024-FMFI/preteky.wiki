@@ -37,4 +37,6 @@ jazyk - C, C++, Java, mozno python - kniznice?, powershell
 raz za dva tyzdne sa hlasit s progresom
 
 ----------
+[praca minulorocnej skupiny](https://github.com/TIS2023-FMFI/sportovy-pretek)
+
 
