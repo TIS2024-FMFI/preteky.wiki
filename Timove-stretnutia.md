@@ -1,6 +1,6 @@
 # Zapisnice z timovych stretnuti
 ---
-### Dátum: 04.10.2024
+## Dátum: 04.10.2024
 ### Téma: Diskusia o katalógu požiadaviek a rozdelenie úloh v rámci tímu
 
 ### Prehľad stretnutia:
