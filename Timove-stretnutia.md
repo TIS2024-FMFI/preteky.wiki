@@ -1,7 +1,7 @@
 # Zapisnice z timovych stretnuti
 ---
 ## Dátum: 17.10.2024
-***Prítomní: Adam, Miriam, Gabriel, Tomáš**
+**Prítomní: Adam, Miriam, Gabriel, Tomáš**
 
 **Prehľad stretnutia:**
 Po stretnutí so zadávateľom sme mali návrhy na rôzne úpravy katalógu požiadaviek. Na tomto stretnutí sme si tieto návrhy prešli a katalóg spoločne upravili tak aby im vyhovoval. Následne sme katalóg poslali cvičiacemu a zadávateľovi.
