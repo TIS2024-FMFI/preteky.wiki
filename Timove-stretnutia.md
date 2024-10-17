@@ -4,8 +4,8 @@
 **Prítomní: Adam, Miriam, Gabriel, Tomáš**
 
 **Prehľad stretnutia:**
-Po stretnutí so zadávateľom sme mali návrhy na rôzne úpravy katalógu požiadaviek. Na tomto stretnutí sme si tieto návrhy prešli a katalóg spoločne upravili tak aby im vyhovoval. Následne sme katalóg poslali cvičiacemu a zadávateľovi.
-Na záver sme sa zhodli, že môžeme prejsť na fázu návrhu projektu. Každý člen si samostatne naštuduje technológie, ktoré sa v projekte budú používať a následne pri ďalšom stretnutí prediskutujeme nové znalosti a začneme s tvorbou návrhu.
+1. Po stretnutí so zadávateľom sme mali návrhy na rôzne úpravy katalógu požiadaviek. Na tomto stretnutí sme si tieto návrhy prešli a katalóg spoločne upravili tak aby im vyhovoval. Následne sme katalóg poslali cvičiacemu a zadávateľovi.
+2. Na záver sme sa zhodli, že môžeme prejsť na fázu návrhu projektu. Každý člen si samostatne naštuduje technológie, ktoré sa v projekte budú používať a následne pri ďalšom stretnutí prediskutujeme nové znalosti a začneme s tvorbou návrhu.
 
 ---
 ## Dátum: 04.10.2024
