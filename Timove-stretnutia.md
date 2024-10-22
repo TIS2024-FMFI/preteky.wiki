@@ -6,10 +6,10 @@
 
 **Prehľad stretnutia:**
 1. V tíme sme si rozdelili zodpovednosti pre analýzu technológií:
- -Adam: Analýza integrácie pretekov do Google kalendára.
- -Miriam: Prepojenie aplikácie so stránkou Sandberg.
- -Gabriel: Komunikácia aplikácie s is.orienteering.sk.
- -Tomáš: Návrh užívateľského prostredia aplikácie.
+ * Adam: Analýza integrácie pretekov do Google kalendára.
+ * Miriam: Prepojenie aplikácie so stránkou Sandberg.
+ * Gabriel: Komunikácia aplikácie s is.orienteering.sk.
+ * Tomáš: Návrh užívateľského prostredia aplikácie.
 
 ---
 ## Dátum: 17.10.2024
