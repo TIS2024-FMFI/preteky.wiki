@@ -21,7 +21,7 @@
   
 ## Dátum: 17.10.2024
 
-**Prítomní**: Adam Gostič, Miriam, Gabriel, Tomáš
+**Prítomní**: Adam, Miriam, Gabriel, Tomáš
 
 **Agenda**
 - Úpravy katalógu požiadaviek
