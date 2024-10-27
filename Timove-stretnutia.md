@@ -1,18 +1,21 @@
 # Zapisnice z timovych stretnuti
 
 ---
+
 ## Dátum: 22.10.2024
-**Prítomní: Adam, Miriam, Gabriel, Tomáš**
 
-**Agenda: analýza technológií **
+**Prítomní**: Adam, Miriam, Gabriel, Tomáš
 
-Prijaté rozhodnutia:
-* Adam – Analýza integrácie pretekov do Google kalendára.
-* Miriam – Prepojenie aplikácie so stránkou Sandberg.
-* Gabriel – Komunikácia aplikácie s is.orienteering.sk.
-* Tomáš – Návrh užívateľského prostredia aplikácie.
+**Agenda**: Analýza technológií
 
-Termín ďalšieho stretnutia: 30.10.2024
+**Prijaté rozhodnutia**
+* **Adam** – Analýza integrácie pretekov do Google kalendára.
+* **Miriam** – Prepojenie aplikácie so stránkou Sandberg.
+* **Gabriel** – Komunikácia aplikácie s is.orienteering.sk.
+* **Tomáš** – Návrh užívateľského prostredia aplikácie.
+
+**Termín ďalšieho stretnutia**: 30.10.2024
+
 
 ---
   
@@ -32,13 +35,21 @@ Termín ďalšieho stretnutia: 30.10.2024
 
 
 ---
-## Dátum: 04.10.2024
-**Prítomní: Adam, Miriam, Gabriel, Tomáš**
+# Stretnutie  
+**Dátum**: 04.10.2024
 
-**Prehľad stretnutia:**
-1. Zoznam základných požiadaviek: Prešli sme si hlavné požiadavky, ktoré sú pre projekt kľúčové. Každú požiadavku sme si bližšie rozobrali aby bolo jasné, čo si pod ňou predstavujeme a aký má byť výsledok danej požiadavky.
-2. Rozdelenie úloh: V rámci tímu sme si rozdelili prácu na tvorbe katalógu požiadaviek. Každý člen tímu dostal pridelenú časť za ktorú bude zodpovedný:
-    * kapitola 1: Miriam
-    * kapitola 2: Tomáš
-    * kapitola 3: Adam
+**Prítomní**: Adam, Miriam, Gabriel, Tomáš
+
+## Agenda
+- Zoznam základných požiadaviek
+- Rozdelenie úloh na tvorbu katalógu požiadaviek
+
+## Prijaté rozhodnutia
+1. **Zoznam základných požiadaviek** – Prešli sme si hlavné požiadavky, ktoré sú pre projekt kľúčové. Každú požiadavku sme podrobne rozobrali, aby bolo jasné, čo si pod ňou predstavujeme a aký má byť výsledok.
+2. **Rozdelenie úloh na tvorbu katalógu požiadaviek** – V rámci tímu sme si rozdelili prácu na tvorbe katalógu požiadaviek. Každý člen dostal pridelenú kapitolu, za ktorú bude zodpovedný:
+    * **Kapitola 1**: Miriam
+    * **Kapitola 2**: Tomáš
+    * **Kapitola 3**: Adam
+
+**Termín ďalšieho stretnutia**: 17.10.2024
 ---
