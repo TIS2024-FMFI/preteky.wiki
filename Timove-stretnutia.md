@@ -4,20 +4,31 @@
 ## Dátum: 22.10.2024
 **Prítomní: Adam, Miriam, Gabriel, Tomáš**
 
-**Prehľad stretnutia:**
-1. V tíme sme si rozdelili zodpovednosti pre analýzu technológií:
- * Adam: Analýza integrácie pretekov do Google kalendára.
- * Miriam: Prepojenie aplikácie so stránkou Sandberg.
- * Gabriel: Komunikácia aplikácie s is.orienteering.sk.
- * Tomáš: Návrh užívateľského prostredia aplikácie.
+**Agenda: analýza technológií **
+
+Prijaté rozhodnutia:
+* Adam – Analýza integrácie pretekov do Google kalendára.
+* Miriam – Prepojenie aplikácie so stránkou Sandberg.
+* Gabriel – Komunikácia aplikácie s is.orienteering.sk.
+* Tomáš – Návrh užívateľského prostredia aplikácie.
+
+Termín ďalšieho stretnutia: 30.10.2024
 
 ---
-## Dátum: 17.10.2024
-**Prítomní: Adam, Miriam, Gabriel, Tomáš**
+  
+## Dátum**: 17.10.2024
 
-**Prehľad stretnutia:**
-1. Po stretnutí so zadávateľom sme mali návrhy na rôzne úpravy katalógu požiadaviek. Na tomto stretnutí sme si tieto návrhy prešli a katalóg spoločne upravili tak aby im vyhovoval. Následne sme katalóg poslali cvičiacemu a zadávateľovi.
-2. Na záver sme sa zhodli, že môžeme prejsť na fázu návrhu projektu. Každý člen si samostatne naštuduje technológie, ktoré sa v projekte budú používať a následne pri ďalšom stretnutí prediskutujeme nové znalosti a začneme s tvorbou návrhu.
+**Prítomní**: Adam Gostič, Miriam, Gabriel, Tomáš
+
+** Agenda
+- Úpravy katalógu požiadaviek
+- Prechod do fázy návrhu projektu
+
+** Prijaté rozhodnutia
+1. **Úpravy katalógu požiadaviek** – Na základe stretnutia so zadávateľom sme prešli a upravili návrhy na katalóg požiadaviek, aby vyhovoval zadaným podmienkam. Upravený katalóg sme následne poslali cvičiacemu a zadávateľovi.
+2. **Prechod do fázy návrhu projektu** – Dohodli sme sa, že každý člen si individuálne naštuduje technológie potrebné pre projekt, aby sme mohli pri ďalšom stretnutí prediskutovať nové znalosti a začať s návrhom projektu.
+
+**Termín ďalšieho stretnutia**: 22.10.2024
 
 ---
 ## Dátum: 04.10.2024
