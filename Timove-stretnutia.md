@@ -51,5 +51,6 @@
     * **Kapitola 2**: Tomáš
     * **Kapitola 3**: Adam
 
-**Termín ďalšieho stretnutia**: 17.10.2024
+
+
 ---
