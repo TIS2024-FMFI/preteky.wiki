@@ -35,7 +35,7 @@
 
 
 ---
-# Stretnutie  
+
 **Dátum**: 04.10.2024
 
 **Prítomní**: Adam, Miriam, Gabriel, Tomáš
