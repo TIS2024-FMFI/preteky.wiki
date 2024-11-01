@@ -28,4 +28,4 @@ Stretnutie sme začali diskusiou o technológiách, ktoré plánujeme použiť n
 
 Každý člen tímu sa zaviazal pripraviť podrobnú analýzu alebo návrh podľa pridelenej úlohy do ďalšieho stretnutia. Výsledky tejto analýzy nám umožnia zvoliť najefektívnejšie technológie a postupy pre náš projekt.
 
-**Termín ďalšieho stretnutia**: 30.10.2024
+**Termín ďalšieho stretnutia**: 1.11.2024
