@@ -27,7 +27,7 @@
 - Každý člen tímu má za úlohu doplniť svoje zistenia a pripraviť podklady pre špecifikáciu do ďalšieho stretnutia.
 - Tím sa dohodol, že na ďalšom stretnutí budú výsledky prieskumu prediskutované a zapracované do dokumentu.
 
-**Termín ďalšieho stretnutia:** __.11.2024  
+**Termín ďalšieho stretnutia:** 08.11.2024  
 
 ## Záver:
 Tím aktívne pracuje na pridelených úlohách a všetci členovia pokračujú v príprave detailnej špecifikácie vonkajších rozhraní pre úspešnú integráciu potrebných funkcionalít. Na ďalšom stretnutí bude cieľom zapracovať výsledky prieskumu do dokumentu návrhu a pokračovať v návrhu užívateľského rozhrania.
