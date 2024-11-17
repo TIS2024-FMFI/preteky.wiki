@@ -23,4 +23,4 @@
 - Členovia tímu majú pripraviť svoje diagramy a zistenia, ktoré budú prezentované a integrované na ďalšom stretnutí.
 - Na ďalšom stretnutí sa bude diskutovať o výsledkoch analýz API a aktualizuje sa špecifikácia externých rozhraní.
 
-**Termín ďalšieho stretnutia:** __.11.2024  
+**Termín ďalšieho stretnutia:** 15.11.2024  
