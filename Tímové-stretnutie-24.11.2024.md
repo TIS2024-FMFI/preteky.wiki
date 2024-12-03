@@ -28,7 +28,7 @@
 
 ---
 
-**Termín ďalšieho stretnutia:** __.12.2024  
+**Termín ďalšieho stretnutia:** 01.12.2024  
 
 ---
 
