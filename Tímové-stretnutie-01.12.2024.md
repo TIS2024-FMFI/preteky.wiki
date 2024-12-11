@@ -1,6 +1,6 @@
 # Zápisnica zo stretnutia
 
-**Dátum:** 30.11.2024  
+**Dátum:** 01.12.2024  
 **Prítomní:** Adam, Miriam, Gabriel, Tomáš  
 
 ---
