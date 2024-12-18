@@ -21,7 +21,7 @@
 ### 2. Kontrola progresu implementácie  
 - Všetci členovia tímu prezentovali svoj progres:  
   - **Adam:** Pracuje na implementácii GoogleCalendarService a DateConverter modulov.  
-  - **Miriam:** Implementuje funkcionalitu pre komunikáciu s is.orienteering.sk.   
+  - **Miriam:** Implementuje komunikáciu a testovanie komunikácie medziu aplikáciou a Sandbergom.   
   - **Gabriel:** Pracuje na ErrorHandler.  
   - **Tomáš:** Pokračuje s implementáciou rozhrania.
 
